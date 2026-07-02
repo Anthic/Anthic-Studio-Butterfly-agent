@@ -45,4 +45,4 @@ def test_chat_endpoint(mock_run):
     data = response.json()
     assert data["reply"] == "This is a test chat response."
     assert data["session_id"] == "api_test_session"
-    assert data["source"] == "llm"  # Matches schema mapping after fix
+    assert data["source"] == "llm"  
