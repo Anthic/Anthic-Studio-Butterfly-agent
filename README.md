@@ -52,6 +52,13 @@ flowchart TD
 5. **Fallback Safety Guard:** If the retrieved similarity score is below the confidence threshold (0.65), the agent displays the exact fallback message: "I couldn't find that information in the uploaded documents."
 6. **Stateful Memory:** The agent remembers the last 10 conversation turns in the current session for multi-turn coherence.
 
+### Mock Data Sources
+To support the tool calling capabilities without requiring real external database or API integrations, the backend relies on static local JSON mock databases located in the `smartAiAgent/data/` folder:
+* **Orders Mock Database (`smartAiAgent/data/orders.json`):** Contains mock order records including order IDs (e.g., `ORD001`, `ORD002`), shipment status, and estimated delivery dates.
+* **Products Mock Database (`smartAiAgent/data/products.json`):** Contains mock product items with their names, prices, categories, and stock availability metrics (e.g., `Wireless Mouse`, `Mechanical Keyboard`).
+
+These mock files act as the data sources for the agent tools `get_order_status` and `search_product`.
+
 ---
 
 ## Phase 1: Backend Setup (FastAPI & Python)
