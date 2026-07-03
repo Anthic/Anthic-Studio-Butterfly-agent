@@ -62,5 +62,901 @@
     "currency": "USD",
     "in_stock": false,
     "stock_count": 0
+  },
+  {
+    "name": "Fitness Tracker",
+    "category": "Wearables",
+    "price": 144.75,
+    "currency": "CAD",
+    "in_stock": true,
+    "stock_count": 57
+  },
+  {
+    "name": "Smart LED Desk Lamp Classic",
+    "category": "Office",
+    "price": 299.33,
+    "currency": "USD",
+    "in_stock": true,
+    "stock_count": 8
+  },
+  {
+    "name": "Mechanical Keyboard Lite",
+    "category": "Accessories",
+    "price": 257.61,
+    "currency": "EUR",
+    "in_stock": true,
+    "stock_count": 6
+  },
+  {
+    "name": "USB-C Wall Charger 65W Classic",
+    "category": "Power",
+    "price": 2438.27,
+    "currency": "INR",
+    "in_stock": true,
+    "stock_count": 150
+  },
+  {
+    "name": "Portable SSD 1TB Plus",
+    "category": "Storage",
+    "price": 217.07,
+    "currency": "CAD",
+    "in_stock": true,
+    "stock_count": 71
+  },
+  {
+    "name": "Whiteboard Mini",
+    "category": "Office",
+    "price": 55.44,
+    "currency": "USD",
+    "in_stock": true,
+    "stock_count": 24
+  },
+  {
+    "name": "Lightning Cable 1m Gaming",
+    "category": "Cables",
+    "price": 12203.36,
+    "currency": "BDT",
+    "in_stock": true,
+    "stock_count": 117
+  },
+  {
+    "name": "Power Bank 20000mAh Max",
+    "category": "Power",
+    "price": 280.49,
+    "currency": "USD",
+    "in_stock": true,
+    "stock_count": 92
+  },
+  {
+    "name": "Smart Light Bulb Pro",
+    "category": "Lighting",
+    "price": 334.01,
+    "currency": "USD",
+    "in_stock": true,
+    "stock_count": 74
+  },
+  {
+    "name": "Soundbar Pro",
+    "category": "Audio",
+    "price": 2996.34,
+    "currency": "INR",
+    "in_stock": true,
+    "stock_count": 93
+  },
+  {
+    "name": "Foot Rest Mini",
+    "category": "Office",
+    "price": 338.38,
+    "currency": "EUR",
+    "in_stock": true,
+    "stock_count": 18
+  },
+  {
+    "name": "Ring Light with Stand Classic",
+    "category": "Lighting",
+    "price": 129.95,
+    "currency": "CAD",
+    "in_stock": true,
+    "stock_count": 118
+  },
+  {
+    "name": "Bluetooth USB Adapter Classic",
+    "category": "Networking",
+    "price": 345.45,
+    "currency": "EUR",
+    "in_stock": true,
+    "stock_count": 14
+  },
+  {
+    "name": "Webcam 1080p Mini",
+    "category": "Video",
+    "price": 2897.09,
+    "currency": "INR",
+    "in_stock": true,
+    "stock_count": 54
+  },
+  {
+    "name": "Sunset Projection Lamp Lite",
+    "category": "Lighting",
+    "price": 254.61,
+    "currency": "CAD",
+    "in_stock": true,
+    "stock_count": 117
+  },
+  {
+    "name": "Desk Organizer Plus",
+    "category": "Office",
+    "price": 375.03,
+    "currency": "EUR",
+    "in_stock": true,
+    "stock_count": 137
+  },
+  {
+    "name": "Protective Case Max",
+    "category": "Storage",
+    "price": 205.7,
+    "currency": "GBP",
+    "in_stock": true,
+    "stock_count": 56
+  },
+  {
+    "name": "Standing Desk Converter Ultra",
+    "category": "Office",
+    "price": 380.32,
+    "currency": "USD",
+    "in_stock": true,
+    "stock_count": 28
+  },
+  {
+    "name": "Dual Monitor Stand Max",
+    "category": "Office",
+    "price": 41.12,
+    "currency": "GBP",
+    "in_stock": true,
+    "stock_count": 97
+  },
+  {
+    "name": "Motion Sensor Night Light Classic",
+    "category": "Lighting",
+    "price": 14580.64,
+    "currency": "BDT",
+    "in_stock": true,
+    "stock_count": 2
+  },
+  {
+    "name": "Fitness Tracker Classic",
+    "category": "Wearables",
+    "price": 140.73,
+    "currency": "AUD",
+    "in_stock": true,
+    "stock_count": 87
+  },
+  {
+    "name": "Studio Monitor Speakers Max",
+    "category": "Audio",
+    "price": 232.31,
+    "currency": "EUR",
+    "in_stock": true,
+    "stock_count": 67
+  },
+  {
+    "name": "Surge Protector 6-Outlet Classic",
+    "category": "Power",
+    "price": 436.54,
+    "currency": "USD",
+    "in_stock": true,
+    "stock_count": 76
+  },
+  {
+    "name": "Blue Light Screen Protector Gaming",
+    "category": "Display",
+    "price": 84.88,
+    "currency": "EUR",
+    "in_stock": true,
+    "stock_count": 41
+  },
+  {
+    "name": "Travel Adapter",
+    "category": "Power",
+    "price": 168.83,
+    "currency": "GBP",
+    "in_stock": true,
+    "stock_count": 4
+  },
+  {
+    "name": "Wireless Earbuds Elite",
+    "category": "Audio",
+    "price": 38.37,
+    "currency": "EUR",
+    "in_stock": true,
+    "stock_count": 145
+  },
+  {
+    "name": "Bluetooth Speaker Ultra",
+    "category": "Audio",
+    "price": 43.9,
+    "currency": "AUD",
+    "in_stock": true,
+    "stock_count": 136
+  },
+  {
+    "name": "Wireless Presenter Pointer Plus",
+    "category": "Peripherals",
+    "price": 242.88,
+    "currency": "CAD",
+    "in_stock": true,
+    "stock_count": 140
+  },
+  {
+    "name": "Desk Organizer Classic",
+    "category": "Office",
+    "price": 307.22,
+    "currency": "AUD",
+    "in_stock": true,
+    "stock_count": 54
+  },
+  {
+    "name": "USB-C Wall Charger 65W Elite",
+    "category": "Power",
+    "price": 9952.95,
+    "currency": "INR",
+    "in_stock": true,
+    "stock_count": 95
+  },
+  {
+    "name": "Flight Joystick Ultra",
+    "category": "Gaming",
+    "price": 131.46,
+    "currency": "USD",
+    "in_stock": true,
+    "stock_count": 16
+  },
+  {
+    "name": "USB-C Charging Cable 2m Gaming",
+    "category": "Cables",
+    "price": 122.75,
+    "currency": "GBP",
+    "in_stock": true,
+    "stock_count": 56
+  },
+  {
+    "name": "4K Ultra HD Monitor",
+    "category": "Video",
+    "price": 171.9,
+    "currency": "AUD",
+    "in_stock": true,
+    "stock_count": 131
+  },
+  {
+    "name": "HDMI Switcher Ultra",
+    "category": "Video",
+    "price": 274.21,
+    "currency": "EUR",
+    "in_stock": true,
+    "stock_count": 146
+  },
+  {
+    "name": "Motion Sensor Night Light Lite",
+    "category": "Lighting",
+    "price": 241.75,
+    "currency": "AUD",
+    "in_stock": true,
+    "stock_count": 104
+  },
+  {
+    "name": "4K Ultra HD Monitor Pro",
+    "category": "Video",
+    "price": 221.21,
+    "currency": "CAD",
+    "in_stock": true,
+    "stock_count": 108
+  },
+  {
+    "name": "Mesh Wi-Fi System",
+    "category": "Networking",
+    "price": 330.18,
+    "currency": "CAD",
+    "in_stock": true,
+    "stock_count": 25
+  },
+  {
+    "name": "Keyboard Wrist Rest Mini",
+    "category": "Accessories",
+    "price": 432.21,
+    "currency": "AUD",
+    "in_stock": true,
+    "stock_count": 63
+  },
+  {
+    "name": "Ring Light Classic",
+    "category": "Video",
+    "price": 1659.77,
+    "currency": "INR",
+    "in_stock": true,
+    "stock_count": 46
+  },
+  {
+    "name": "Hard Drive Docking Station Lite",
+    "category": "Storage",
+    "price": 462.39,
+    "currency": "AUD",
+    "in_stock": true,
+    "stock_count": 113
+  },
+  {
+    "name": "Signature Pad Pro",
+    "category": "Peripherals",
+    "price": 329.54,
+    "currency": "USD",
+    "in_stock": true,
+    "stock_count": 138
+  },
+  {
+    "name": "Portable Monitor 15.6 Inch Pro",
+    "category": "Display",
+    "price": 425.85,
+    "currency": "AUD",
+    "in_stock": true,
+    "stock_count": 42
+  },
+  {
+    "name": "Mesh Wi-Fi System Ultra",
+    "category": "Networking",
+    "price": 433.67,
+    "currency": "EUR",
+    "in_stock": true,
+    "stock_count": 15
+  },
+  {
+    "name": "Seat Cushion",
+    "category": "Office",
+    "price": 2872.47,
+    "currency": "INR",
+    "in_stock": true,
+    "stock_count": 116
+  },
+  {
+    "name": "SD Card Reader Classic",
+    "category": "Storage",
+    "price": 362.01,
+    "currency": "CAD",
+    "in_stock": true,
+    "stock_count": 39
+  },
+  {
+    "name": "HDMI Switcher Lite",
+    "category": "Video",
+    "price": 293.79,
+    "currency": "USD",
+    "in_stock": true,
+    "stock_count": 138
+  },
+  {
+    "name": "Mouse Pad",
+    "category": "Accessories",
+    "price": 296.24,
+    "currency": "USD",
+    "in_stock": true,
+    "stock_count": 128
+  },
+  {
+    "name": "Blue Light Screen Protector Plus",
+    "category": "Display",
+    "price": 480.77,
+    "currency": "USD",
+    "in_stock": true,
+    "stock_count": 20
+  },
+  {
+    "name": "Touchscreen Monitor Pro",
+    "category": "Display",
+    "price": 43.29,
+    "currency": "GBP",
+    "in_stock": true,
+    "stock_count": 60
+  },
+  {
+    "name": "Network Switch 8-Port Gaming",
+    "category": "Networking",
+    "price": 293.66,
+    "currency": "EUR",
+    "in_stock": true,
+    "stock_count": 10
+  },
+  {
+    "name": "RGB Corner Floor Lamp Max",
+    "category": "Lighting",
+    "price": 295.99,
+    "currency": "CAD",
+    "in_stock": true,
+    "stock_count": 133
+  },
+  {
+    "name": "Audio Aux Cable Lite",
+    "category": "Cables",
+    "price": 360.92,
+    "currency": "CAD",
+    "in_stock": true,
+    "stock_count": 61
+  },
+  {
+    "name": "SD Card Reader Plus",
+    "category": "Storage",
+    "price": 326.29,
+    "currency": "CAD",
+    "in_stock": true,
+    "stock_count": 117
+  },
+  {
+    "name": "HDMI 2.1 Cable 1.5m",
+    "category": "Cables",
+    "price": 6325.24,
+    "currency": "INR",
+    "in_stock": true,
+    "stock_count": 144
+  },
+  {
+    "name": "Bluetooth Speaker Classic",
+    "category": "Audio",
+    "price": 257.87,
+    "currency": "EUR",
+    "in_stock": true,
+    "stock_count": 33
+  },
+  {
+    "name": "HDMI 2.1 Cable 1.5m Lite",
+    "category": "Cables",
+    "price": 4632.32,
+    "currency": "BDT",
+    "in_stock": true,
+    "stock_count": 112
+  },
+  {
+    "name": "Blue Light Screen Protector Elite",
+    "category": "Display",
+    "price": 492.08,
+    "currency": "GBP",
+    "in_stock": true,
+    "stock_count": 135
+  },
+  {
+    "name": "Bluetooth Dongle Elite",
+    "category": "Accessories",
+    "price": 60.75,
+    "currency": "CAD",
+    "in_stock": true,
+    "stock_count": 34
+  },
+  {
+    "name": "External HDD 2TB Pro",
+    "category": "Storage",
+    "price": 281.07,
+    "currency": "CAD",
+    "in_stock": true,
+    "stock_count": 69
+  },
+  {
+    "name": "Protective Case Lite",
+    "category": "Storage",
+    "price": 178.0,
+    "currency": "CAD",
+    "in_stock": true,
+    "stock_count": 67
+  },
+  {
+    "name": "Smart Plug Elite",
+    "category": "Power",
+    "price": 34.88,
+    "currency": "AUD",
+    "in_stock": true,
+    "stock_count": 108
+  },
+  {
+    "name": "Mini Projector Screen",
+    "category": "Display",
+    "price": 173.43,
+    "currency": "USD",
+    "in_stock": true,
+    "stock_count": 33
+  },
+  {
+    "name": "GPS Sports Watch Plus",
+    "category": "Wearables",
+    "price": 226.49,
+    "currency": "CAD",
+    "in_stock": true,
+    "stock_count": 109
+  },
+  {
+    "name": "Uninterruptible Power Supply (UPS) Pro",
+    "category": "Power",
+    "price": 473.06,
+    "currency": "USD",
+    "in_stock": true,
+    "stock_count": 38
+  },
+  {
+    "name": "Uninterruptible Power Supply (UPS) Mini",
+    "category": "Power",
+    "price": 280.73,
+    "currency": "GBP",
+    "in_stock": true,
+    "stock_count": 110
+  },
+  {
+    "name": "Ergonomic Office Chair Elite",
+    "category": "Office",
+    "price": 13535.23,
+    "currency": "BDT",
+    "in_stock": true,
+    "stock_count": 10
+  },
+  {
+    "name": "Ethernet Cat6 Cable 5m Lite",
+    "category": "Cables",
+    "price": 60.36,
+    "currency": "CAD",
+    "in_stock": true,
+    "stock_count": 143
+  },
+  {
+    "name": "Dual Monitor Mount Gaming",
+    "category": "Display",
+    "price": 85.72,
+    "currency": "CAD",
+    "in_stock": true,
+    "stock_count": 60
+  },
+  {
+    "name": "Touchscreen Monitor Plus",
+    "category": "Display",
+    "price": 540.43,
+    "currency": "INR",
+    "in_stock": true,
+    "stock_count": 85
+  },
+  {
+    "name": "Barcode Scanner Lite",
+    "category": "Peripherals",
+    "price": 2808.37,
+    "currency": "BDT",
+    "in_stock": true,
+    "stock_count": 27
+  },
+  {
+    "name": "Wi-Fi 6 Router Ultra",
+    "category": "Networking",
+    "price": 107.78,
+    "currency": "EUR",
+    "in_stock": true,
+    "stock_count": 117
+  },
+  {
+    "name": "Webcam 1080p Lite",
+    "category": "Video",
+    "price": 3484.14,
+    "currency": "INR",
+    "in_stock": true,
+    "stock_count": 17
+  },
+  {
+    "name": "External Sound Card Mini",
+    "category": "Peripherals",
+    "price": 259.6,
+    "currency": "CAD",
+    "in_stock": true,
+    "stock_count": 137
+  },
+  {
+    "name": "USB-C Charging Cable 2m Pro",
+    "category": "Cables",
+    "price": 3089.23,
+    "currency": "BDT",
+    "in_stock": true,
+    "stock_count": 67
+  },
+  {
+    "name": "Mechanical Keyboard Gaming",
+    "category": "Accessories",
+    "price": 3653.16,
+    "currency": "INR",
+    "in_stock": true,
+    "stock_count": 80
+  },
+  {
+    "name": "Patch Panel Classic",
+    "category": "Networking",
+    "price": 198.74,
+    "currency": "USD",
+    "in_stock": true,
+    "stock_count": 147
+  },
+  {
+    "name": "HDMI Switcher",
+    "category": "Video",
+    "price": 223.66,
+    "currency": "CAD",
+    "in_stock": true,
+    "stock_count": 133
+  },
+  {
+    "name": "Signature Pad Lite",
+    "category": "Peripherals",
+    "price": 6753.81,
+    "currency": "BDT",
+    "in_stock": true,
+    "stock_count": 84
+  },
+  {
+    "name": "Sunset Projection Lamp Pro",
+    "category": "Lighting",
+    "price": 451.01,
+    "currency": "CAD",
+    "in_stock": true,
+    "stock_count": 129
+  },
+  {
+    "name": "SD Card Reader Mini",
+    "category": "Storage",
+    "price": 7062.92,
+    "currency": "INR",
+    "in_stock": true,
+    "stock_count": 141
+  },
+  {
+    "name": "Whiteboard Max",
+    "category": "Office",
+    "price": 470.77,
+    "currency": "CAD",
+    "in_stock": true,
+    "stock_count": 44
+  },
+  {
+    "name": "Disco Party Lights Elite",
+    "category": "Lighting",
+    "price": 5614.99,
+    "currency": "INR",
+    "in_stock": false,
+    "stock_count": 0
+  },
+  {
+    "name": "M.2 NVMe SSD 500GB Lite",
+    "category": "Storage",
+    "price": 7921.86,
+    "currency": "INR",
+    "in_stock": true,
+    "stock_count": 82
+  },
+  {
+    "name": "Gaming Keypad Ultra",
+    "category": "Gaming",
+    "price": 114.7,
+    "currency": "CAD",
+    "in_stock": true,
+    "stock_count": 121
+  },
+  {
+    "name": "Wireless Presenter Pointer Pro",
+    "category": "Peripherals",
+    "price": 7974.05,
+    "currency": "BDT",
+    "in_stock": true,
+    "stock_count": 85
+  },
+  {
+    "name": "Soundbar Elite",
+    "category": "Audio",
+    "price": 405.21,
+    "currency": "EUR",
+    "in_stock": true,
+    "stock_count": 37
+  },
+  {
+    "name": "Wireless Mouse Lite",
+    "category": "Accessories",
+    "price": 6229.36,
+    "currency": "INR",
+    "in_stock": true,
+    "stock_count": 18
+  },
+  {
+    "name": "Console Charging Dock Gaming",
+    "category": "Gaming",
+    "price": 361.98,
+    "currency": "EUR",
+    "in_stock": true,
+    "stock_count": 98
+  },
+  {
+    "name": "Console Charging Dock Lite",
+    "category": "Gaming",
+    "price": 331.46,
+    "currency": "EUR",
+    "in_stock": true,
+    "stock_count": 1
+  },
+  {
+    "name": "Vertical Ergonomic Mouse Max",
+    "category": "Peripherals",
+    "price": 96.17,
+    "currency": "EUR",
+    "in_stock": true,
+    "stock_count": 132
+  },
+  {
+    "name": "Mechanical Gaming Keyboard Classic",
+    "category": "Gaming",
+    "price": 459.55,
+    "currency": "EUR",
+    "in_stock": true,
+    "stock_count": 31
+  },
+  {
+    "name": "Gaming Controller Ultra",
+    "category": "Gaming",
+    "price": 270.24,
+    "currency": "CAD",
+    "in_stock": true,
+    "stock_count": 143
+  },
+  {
+    "name": "Sunset Projection Lamp Ultra",
+    "category": "Lighting",
+    "price": 409.34,
+    "currency": "GBP",
+    "in_stock": true,
+    "stock_count": 129
+  },
+  {
+    "name": "Network Cable Tester Ultra",
+    "category": "Networking",
+    "price": 374.38,
+    "currency": "EUR",
+    "in_stock": true,
+    "stock_count": 121
+  },
+  {
+    "name": "Gaming Mouse Bungee Lite",
+    "category": "Gaming",
+    "price": 322.44,
+    "currency": "AUD",
+    "in_stock": true,
+    "stock_count": 133
+  },
+  {
+    "name": "VR Headset Stand Elite",
+    "category": "Gaming",
+    "price": 1051.59,
+    "currency": "INR",
+    "in_stock": true,
+    "stock_count": 73
+  },
+  {
+    "name": "HDMI Switcher Mini",
+    "category": "Video",
+    "price": 13448.89,
+    "currency": "BDT",
+    "in_stock": true,
+    "stock_count": 20
+  },
+  {
+    "name": "Dual Monitor Stand Lite",
+    "category": "Office",
+    "price": 7031.31,
+    "currency": "INR",
+    "in_stock": true,
+    "stock_count": 54
+  },
+  {
+    "name": "USB Microphone Max",
+    "category": "Audio",
+    "price": 8367.86,
+    "currency": "BDT",
+    "in_stock": true,
+    "stock_count": 106
+  },
+  {
+    "name": "Laptop Stand Max",
+    "category": "Accessories",
+    "price": 9076.93,
+    "currency": "INR",
+    "in_stock": true,
+    "stock_count": 149
+  },
+  {
+    "name": "Smart Thermostat Gaming",
+    "category": "Smart Home",
+    "price": 4926.7,
+    "currency": "INR",
+    "in_stock": true,
+    "stock_count": 90
+  },
+  {
+    "name": "SD Card Reader Max",
+    "category": "Storage",
+    "price": 376.27,
+    "currency": "GBP",
+    "in_stock": true,
+    "stock_count": 139
+  },
+  {
+    "name": "Smart Card Reader Lite",
+    "category": "Peripherals",
+    "price": 2428.39,
+    "currency": "INR",
+    "in_stock": true,
+    "stock_count": 111
+  },
+  {
+    "name": "Mechanical Gaming Keyboard Max",
+    "category": "Gaming",
+    "price": 10198.67,
+    "currency": "BDT",
+    "in_stock": true,
+    "stock_count": 103
+  },
+  {
+    "name": "Smart Lock Ultra",
+    "category": "Smart Home",
+    "price": 490.54,
+    "currency": "EUR",
+    "in_stock": true,
+    "stock_count": 136
+  },
+  {
+    "name": "Keyboard Wrist Rest Gaming",
+    "category": "Accessories",
+    "price": 334.86,
+    "currency": "GBP",
+    "in_stock": true,
+    "stock_count": 21
+  },
+  {
+    "name": "Wearable Action Camera Plus",
+    "category": "Wearables",
+    "price": 236.22,
+    "currency": "AUD",
+    "in_stock": true,
+    "stock_count": 12
+  },
+  {
+    "name": "Green Screen Mini",
+    "category": "Video",
+    "price": 11537.83,
+    "currency": "BDT",
+    "in_stock": true,
+    "stock_count": 97
+  },
+  {
+    "name": "SD Card Reader Elite",
+    "category": "Storage",
+    "price": 50.12,
+    "currency": "AUD",
+    "in_stock": true,
+    "stock_count": 4
+  },
+  {
+    "name": "Smart Garage Door Opener",
+    "category": "Smart Home",
+    "price": 3751.22,
+    "currency": "BDT",
+    "in_stock": true,
+    "stock_count": 17
+  },
+  {
+    "name": "Trackball Mouse",
+    "category": "Peripherals",
+    "price": 107.68,
+    "currency": "EUR",
+    "in_stock": true,
+    "stock_count": 5
+  },
+  {
+    "name": "Ring Light with Stand Lite",
+    "category": "Lighting",
+    "price": 242.03,
+    "currency": "EUR",
+    "in_stock": true,
+    "stock_count": 29
   }
 ]

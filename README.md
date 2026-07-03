@@ -244,7 +244,10 @@ Verify that all routing modes and functions are active by executing these scenar
 
 * **Custom Agent Router:** Bypassed bloated agent frameworks like LangChain in favor of a clean, direct routing script. This maintains full pipeline control and simplifies optimization.
 * **Native Tool Calls:** Leveraged Mistral's native tool calling protocol, which prevents formatting syntax issues common with manual regex parser agents.
-* **Qdrant Database Selection:** Chose Qdrant over standard FAISS indexes because of its native support for document metadata filtering, allowing users to isolate their searches to specific documents of Studio Butterfly.
+* **Vector Database Selection (Why Qdrant over FAISS/ChromaDB):** While the assignment permits FAISS or ChromaDB, we selected **Qdrant** as the primary vector store for several architectural reasons:
+  * **Enterprise-grade & Scalable:** FAISS is a flat vector search library (not a database) lacking native metadata filtering, while ChromaDB can be unstable in multi-tenant environments. Qdrant is a robust, cloud-native vector database.
+  * **Local-first / Serverless Execution:** Qdrant supports running as a lightweight, local, file-based database (`./qdrant_data`) directly in Python without requiring a separate Docker container, making it ideal for evaluation.
+  * **Powerful Payload Filtering:** It enables precise metadata-based queries (e.g., isolating searches to specific user documents or session context) which is critical for scalable RAG pipelines.
 * **Memory Buffer Constraints:** Constrained in-memory conversations using a Pydantic-friendly deque structure capped at 10 items. This prevents memory leaks and ensures high query performance.
 
 ---

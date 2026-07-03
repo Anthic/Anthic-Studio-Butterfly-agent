@@ -14,7 +14,6 @@ router = APIRouter(prefix="/chat", tags=["Agent Chat"])
 async def chat_with_agent(payload: ChatRequest) -> ChatResponse:
     """
     Send a message to the AI agent.
-    
     The agent will route the message to the appropriate source (RAG, Mock Tool, or Direct LLM).
     """
     try:
@@ -35,4 +34,30 @@ async def chat_with_agent(payload: ChatRequest) -> ChatResponse:
         session_id=payload.session_id,
         source=response.source,
         metadata=response.metadata,
+    )
+from fastapi.responses import StreamingResponse
+
+
+@router.post("/stream", tags=["Agent Chat"])
+async def stream_chat_with_agent(payload: ChatRequest) -> StreamingResponse:
+    """
+    Stream the AI agent's response token by token using Server-Sent Events (SSE).
+    Tool calls and RAG retrieval happen synchronously; only the final LLM
+    text generation is streamed.
+    """
+    def generate():
+        yield from agent_router.process_stream(
+            session_id=payload.session_id,
+            user_message=payload.message,
+            source_files=payload.source_files,
+        )
+
+    return StreamingResponse(
+        generate(),
+        media_type="text/event-stream",
+        headers={
+            "Cache-Control": "no-cache",
+            "X-Accel-Buffering": "no",     
+            "Access-Control-Allow-Origin": "*",
+        },
     )

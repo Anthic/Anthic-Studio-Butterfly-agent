@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState, useEffect, useRef } from "react";
-import { uploadFile, sendChatMessage } from "@/lib/api";
+import { uploadFile, sendChatMessage, streamChatMessage } from "@/lib/api";
 import { IngestedDoc, Message } from "@/types/types";
 
 export default function Home() {
@@ -20,6 +20,10 @@ export default function Home() {
 
   const fileInputRef = useRef<HTMLInputElement>(null);
   const chatEndRef = useRef<HTMLDivElement>(null);
+
+  const [streamingMessage, setStreamingMessage] = useState<string>("");
+  const [streamingSource, setStreamingSource] = useState<string>("");
+
 
   // Generate unique session ID on mount
   useEffect(() => {
@@ -122,6 +126,59 @@ export default function Home() {
       setIsSending(false);
     }
   };
+
+const handleStreamSend = async (textToSend?: string) => {
+  const text = (textToSend || input).trim();
+  if (!text || isSending) return;
+
+  if (!textToSend) setInput("");
+  setErrorMessage("");
+  setIsSending(true);
+  setStreamingMessage("");
+  setStreamingSource("");
+
+  const userMsgId = `msg_${Date.now()}`;
+  setMessages((prev) => [...prev, { id: userMsgId, role: "user", content: text }]);
+
+  const activeFilters = docs.filter((d) => d.selected).map((d) => d.name);
+
+  try {
+    let accumulatedReply = "";
+    let detectedSource = "llm";
+
+    await streamChatMessage(
+      text,
+      sessionId,
+      activeFilters,
+    
+      (token, source) => {
+        accumulatedReply += token;
+        if (source) detectedSource = source;
+        setStreamingMessage(accumulatedReply);
+        setStreamingSource(detectedSource);
+      },
+      
+      () => {
+        setMessages((prev) => [
+          ...prev,
+          {
+            id: `msg_${Date.now() + 1}`,
+            role: "assistant",
+            content: accumulatedReply,
+            source: detectedSource as "llm" | "tool" | "rag",
+          },
+        ]);
+        setStreamingMessage("");
+        setStreamingSource("");
+        setIsSending(false);
+      }
+    );
+  } catch (err: any) {
+    setErrorMessage(err.message || "Streaming failed.");
+    setStreamingMessage("");
+    setIsSending(false);
+  }
+};
 
   const toggleDocSelect = (name: string) => {
     setDocs((prev) =>
@@ -338,7 +395,7 @@ export default function Home() {
                           {doc.questions.map((q, qIdx) => (
                             <button
                               key={qIdx}
-                              onClick={() => handleSend(q)}
+                              onClick={() => handleStreamSend(q)}
                               className="text-left text-[11px] text-zinc-400 hover:text-zinc-200 hover:underline truncate"
                             >
                               • {q}
@@ -407,7 +464,23 @@ export default function Home() {
                     )}
                   </div>
                 ))}
-                {isSending && (
+                {isSending && streamingMessage && (
+                  <div className="flex flex-col max-w-[85%] mr-auto items-start">
+                    <div className="rounded-lg px-4 py-3 shadow-sm bg-zinc-900 border border-zinc-800 text-zinc-200 rounded-bl-none">
+                      <div className="space-y-1">
+                        {renderMessageContent(streamingMessage)}
+                      </div>
+                    </div>
+                    {streamingSource && (
+                      <div className="flex items-center gap-2 mt-1.5 px-1 select-none">
+                        <span className="text-[9px] font-mono uppercase px-2 py-0.5 rounded border border-zinc-800 bg-zinc-900 text-zinc-400">
+                          Route: {streamingSource}
+                        </span>
+                      </div>
+                    )}
+                  </div>
+                )}
+                {isSending && !streamingMessage && (
                   <div className="flex items-center gap-1.5 max-w-[55px] bg-zinc-900 border border-zinc-800 rounded px-3 py-2">
                     <span className="h-1 w-1 bg-zinc-500 rounded-full animate-bounce"></span>
                     <span className="h-1 w-1 bg-zinc-500 rounded-full animate-bounce [animation-delay:0.2s]"></span>
@@ -433,12 +506,12 @@ export default function Home() {
               type="text"
               value={input}
               onChange={(e) => setInput(e.target.value)}
-              onKeyDown={(e) => e.key === "Enter" && handleSend()}
+              onKeyDown={(e) => e.key === "Enter" && handleStreamSend()}
               placeholder="Ask a support question or type order ID..."
               className="flex-1 h-10 px-4 bg-zinc-900 border border-zinc-800 rounded text-sm focus:outline-none focus:border-zinc-700 transition-colors placeholder-zinc-600 text-zinc-300"
             />
             <button
-              onClick={() => handleSend()}
+              onClick={() => handleStreamSend()}
               disabled={isSending || !input.trim()}
               className="h-10 px-4 bg-zinc-100 hover:bg-zinc-200 disabled:bg-zinc-900 disabled:text-zinc-600 rounded text-sm font-medium text-zinc-950 transition-colors flex items-center gap-2"
             >
@@ -456,7 +529,7 @@ export default function Home() {
               className="flex h-9 items-center justify-between px-6 bg-zinc-900/20 hover:bg-zinc-900/40 border-b border-zinc-900 cursor-pointer select-none"
             >
               <div className="flex items-center gap-2 text-[10px] font-mono font-semibold text-zinc-500">
-                <span>💻 Engine Execution logs</span>
+                <span> Engine Execution logs</span>
               </div>
               <span className="text-[10px] text-zinc-600">{showDebug ? "▼ Minimize" : "▲ Expand Logs"}</span>
             </div>

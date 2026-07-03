@@ -87,6 +87,104 @@ class AgentRouter :
         )
     
     
+    #streaming message to front
+    def process_stream(
+        self,
+        session_id: str,
+        user_message: str,
+        source_files: list[str] | None = None,
+    ):
+        """
+        Same routing logic as process(), but streams the final LLM reply
+        token by token. Yields SSE-formatted strings.
+        Tool calls and RAG retrieval happen synchronously before streaming starts.
+        """
+        message = user_message.strip()
+        if not message:
+            yield "data: {\"token\": \"Please send a message.\"}\n\n"
+            yield "data: [DONE]\n\n"
+            return
+
+        memory = memory_store.get_or_create_session(session_id)
+        messages = self._build_base_messages(memory.get_history(), message)
+
+        # First non-streaming call to decide routing
+        first_response = self._call_llm(messages=messages, tools=TOOL_DEFINITIONS)
+        finish_reason = first_response["finish_reason"]
+        assistant_message = first_response["message"]
+
+        final_messages: list[dict[str, Any]] = []
+        source: ResponseSource = "llm"
+
+        if finish_reason == "tool_calls":
+            
+            source = "tool"
+            tool_calls = list(getattr(assistant_message, "tool_calls", None) or [])
+            messages.append(self._assistant_message_to_dict(assistant_message))
+
+            for tool_call in tool_calls:
+                tool_name = tool_call.function.name
+                tool_args = self._parse_tool_arguments(tool_call.function.arguments)
+                tool_result = execute_tool(tool_name, tool_args)
+                messages.append({
+                    "role": "tool",
+                    "tool_call_id": getattr(tool_call, "id", None),
+                    "name": tool_name,
+                    "content": json.dumps(tool_result, ensure_ascii=False),
+                })
+
+            final_messages = messages
+
+        else:
+            direct_reply = self._message_content(assistant_message)
+
+            if self._should_try_rag(direct_reply):
+                
+                source = "rag"
+                chunks = retrieve(message, source_files=source_files)
+
+                if not chunks:
+                    yield f"data: {{\"token\": \"{FALLBACK_MESSAGE}\"}}\n\n"
+                    yield "data: [DONE]\n\n"
+                    memory.add_turn("user", message)
+                    memory.add_turn("assistant", FALLBACK_MESSAGE)
+                    return
+
+                context = format_chunks_for_prompt(chunks)
+                rag_prompt = build_rag_prompt(user_message=message, context=context)
+                final_messages = [
+                    {"role": "system", "content": SYSTEM_PROMPT},
+                    *memory.get_history(),
+                    {"role": "user", "content": rag_prompt},
+                ]
+            else:
+              
+                final_messages = messages
+
+        #  Stream the final reply
+        full_reply = ""
+        stream = self._client.chat.stream(
+            model=self._model,
+            messages=final_messages,
+            temperature=0.2,
+        )
+
+        for event in stream:
+            delta = event.data.choices[0].delta.content
+            if delta:
+                full_reply += delta
+               
+                safe_delta = delta.replace("\\", "\\\\").replace('"', '\\"').replace("\n", "\\n")
+                yield f"data: {{\"token\": \"{safe_delta}\", \"source\": \"{source}\"}}\n\n"
+
+        yield "data: [DONE]\n\n"
+
+       
+        memory.add_turn("user", message)
+        memory.add_turn("assistant", full_reply)
+    
+
+    
     def _build_base_messages(
         self,
         history: list[dict[str, str]],
