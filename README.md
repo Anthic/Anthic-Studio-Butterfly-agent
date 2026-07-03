@@ -2,7 +2,7 @@
 **A Production-Grade Decision-Making AI Agent with RAG, Stateful Memory, and Mock Tool Calling**
 
 > [!TIP]
-> **Video Tutorial:** To make the installation and setup process as easy as possible, a video tutorial walkthrough has been provided. You can watch the full setup and demo here: [Watch Setup & Demo Video](https://go.screenpal.com/watch/cOie6ynU2aU)
+> **Video Tutorial:** To make the installation and setup process as easy as possible, a video tutorial walkthrough has been provided. You can watch the full setup and demo here: [Watch Setup & Demo Video](https://go.screenpal.com/watch/cOie6CnU2zT)
 
 Welcome! This repository hosts a robust and modern **Studio Butterfly AI Support Agent** designed with autonomous decision-making routing capabilities. Depending on the user's message, the agent dynamically decides whether to answer directly using general knowledge, query the uploaded document database of Studio Butterfly (RAG), or trigger mock tools to look up order and product information.
 
