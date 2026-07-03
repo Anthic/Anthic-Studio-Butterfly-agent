@@ -100,9 +100,9 @@ source .venv/bin/activate
 ```
 
 ### 4. Install Backend Dependencies
-Install all required libraries inside your activated virtual environment:
+Since the project uses `pyproject.toml` and `uv.lock` for package management, you can easily synchronize and install all dependencies using `uv sync`:
 ```bash
-uv pip install -r requirements.txt
+uv sync
 ```
 
 ### 5. Configuration Setup (.env)
