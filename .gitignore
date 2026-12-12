@@ -8,7 +8,6 @@ wheels/
 
 # Virtual environments
 .venv
-.env
 qdrant_data/
 
 .pytest_cache/
@@ -48,8 +47,6 @@ yarn-error.log*
 .pnpm-debug.log*
 
 # env files (can opt-in for committing if needed)
-.env*
-.env.local
 
 
 # vercel
@@ -58,3 +55,4 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+config.bat
