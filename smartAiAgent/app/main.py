@@ -6,10 +6,6 @@ from app.vector_store.qdrant_client import create_collection_if_not_exists
 from app.api.routes.ingest import router as ingest_router
 from app.api.routes.chat import router as chat_router
 
-import helpers.date_helper
-import helpers.file_helper
-import helpers.string_helper
-import helpers.validation_helper
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     #Startup 
